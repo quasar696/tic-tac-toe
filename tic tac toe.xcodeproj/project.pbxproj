@@ -13,6 +13,8 @@
 		EF7A8D942C92A4B5003A903A /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EF7A8D922C92A4B5003A903A /* Main.storyboard */; };
 		EF7A8D962C92A4B6003A903A /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EF7A8D952C92A4B6003A903A /* Assets.xcassets */; };
 		EF7A8D992C92A4B6003A903A /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = EF7A8D972C92A4B6003A903A /* LaunchScreen.storyboard */; };
+		EFD0B2472CA01D6C000B9DF1 /* XO.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFD0B2462CA01D6C000B9DF1 /* XO.swift */; };
+		EFD0B2492CA01DFD000B9DF1 /* TicTacToe.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFD0B2482CA01DFD000B9DF1 /* TicTacToe.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -24,6 +26,8 @@
 		EF7A8D952C92A4B6003A903A /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		EF7A8D982C92A4B6003A903A /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		EF7A8D9A2C92A4B6003A903A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EFD0B2462CA01D6C000B9DF1 /* XO.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = XO.swift; sourceTree = "<group>"; };
+		EFD0B2482CA01DFD000B9DF1 /* TicTacToe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TicTacToe.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,6 +60,9 @@
 		EF7A8D8B2C92A4B5003A903A /* tic tac toe */ = {
 			isa = PBXGroup;
 			children = (
+				EFD0B2452CA01CFC000B9DF1 /* Controller */,
+				EFD0B2442CA01CF3000B9DF1 /* View */,
+				EFD0B2432CA01CEB000B9DF1 /* Model */,
 				EF7A8D8C2C92A4B5003A903A /* AppDelegate.swift */,
 				EF7A8D8E2C92A4B5003A903A /* SceneDelegate.swift */,
 				EF7A8D902C92A4B5003A903A /* ViewController.swift */,
@@ -65,6 +72,29 @@
 				EF7A8D9A2C92A4B6003A903A /* Info.plist */,
 			);
 			path = "tic tac toe";
+			sourceTree = "<group>";
+		};
+		EFD0B2432CA01CEB000B9DF1 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				EFD0B2462CA01D6C000B9DF1 /* XO.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		EFD0B2442CA01CF3000B9DF1 /* View */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		EFD0B2452CA01CFC000B9DF1 /* Controller */ = {
+			isa = PBXGroup;
+			children = (
+				EFD0B2482CA01DFD000B9DF1 /* TicTacToe.swift */,
+			);
+			path = Controller;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -140,7 +170,9 @@
 			files = (
 				EF7A8D912C92A4B5003A903A /* ViewController.swift in Sources */,
 				EF7A8D8D2C92A4B5003A903A /* AppDelegate.swift in Sources */,
+				EFD0B2472CA01D6C000B9DF1 /* XO.swift in Sources */,
 				EF7A8D8F2C92A4B5003A903A /* SceneDelegate.swift in Sources */,
+				EFD0B2492CA01DFD000B9DF1 /* TicTacToe.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
