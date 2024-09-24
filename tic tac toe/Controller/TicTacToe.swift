@@ -35,5 +35,10 @@ class TicTacToe {
         }
         return nil
     }
+    
+    func restartGame() {
+            arrayXO = Array(repeating: XO(), count: 9)
+            counter = 0
+    }
 }
 

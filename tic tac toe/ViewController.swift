@@ -46,8 +46,7 @@ class ViewController: UIViewController {
 
         @IBAction func resetGame() {
             statusLabel.text = ""
-            game.arrayXO = Array(repeating: XO(), count: 9)
-            game.counter = 0
+            game.restartGame()
             
             for button in buttons {
                 button.setTitle("", for: .normal)
